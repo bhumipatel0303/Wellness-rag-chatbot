@@ -1,4 +1,4 @@
-# InnerWhispers Wellness Assistant — RAG Chatbot
+# Wellness Assistant — RAG Chatbot
 
 A Retrieval-Augmented Generation (RAG) chatbot that answers everyday wellness
 questions (stress management, sleep, mindfulness, work-life balance, anxiety
