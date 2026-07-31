@@ -1,3 +1,4 @@
+<img width="1843" height="962" alt="Screenshot 2026-07-31 125202" src="https://github.com/user-attachments/assets/d24e09ab-037c-4254-baa7-d41f39b98503" />
 # Wellness Assistant — RAG Chatbot
 
 A Retrieval-Augmented Generation (RAG) chatbot that answers everyday wellness
